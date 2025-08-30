@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "167206198894",
+    "project_id": "photo-app-f6d6b",
+    "storage_bucket": "photo-app-f6d6b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:167206198894:android:f8718b55cc5f552b34507f",
+        "android_client_info": {
+          "package_name": "com.example.testvision"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChHY54pDbkNpcAjBm1YvLcVJhxQx8K7QU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

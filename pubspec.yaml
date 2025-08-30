@@ -1,0 +1,43 @@
+name: testvision
+description: "Application Flutter pour signalement avec Firebase et EmailJS"
+publish_to: 'none' # Ne pas publier sur pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.8.1 <4.0.0"
+
+# Dépendances principales pour le projet
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+
+  # Gestion de la caméra et images
+  camera: ^0.11.0+1        # Pour utiliser la caméra
+  image_picker: ^1.1.0     # Pour sélectionner des images depuis la galerie ou la caméra
+  path: ^1.8.3             # Manipulation de chemins de fichiers
+  path_provider: ^2.0.14   # Accès aux fichiers locaux
+
+
+
+  # Réseau / API
+  http: ^1.1.0             # Pour utiliser l'API REST EmailJS
+  url_launcher: ^6.1.10    # Pour ouvrir des liens, WhatsApp ou Email
+
+  # Emails (optionnel si tu veux gérer localement)
+  mailer: ^6.0.1
+  permission_handler: ^11.3.1
+  cloudinary_public: ^0.23.1
+
+# Dépendances pour le développement et tests
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+# Configuration Flutter
+flutter:
+  uses-material-design: true
